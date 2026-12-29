@@ -1,10 +1,10 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taylor Jackson - Resume</title>
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Taylor Jackson - Resume</title>
 <style>
 * {
   margin: 0;
@@ -180,7 +180,7 @@ ul {
   display: none;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
   body { padding: 16px 10px; }
 
   .header { padding: 32px 24px; }
@@ -206,7 +206,7 @@ ul {
 /* --- UPDATED PRINT RULES FOR 1-PAGE OUTPUT --- */
 @media print {
   @page { 
-    margin: 0.4in 0.4in; /* Tighter margins to maximize space */
+    margin: 0.35in 0.4in; /* Tighter margins to maximize space */
   }
 
   * {
@@ -297,167 +297,120 @@ ul {
     margin-bottom: 4px !important;
   }
 }
+
+@media print {
+  body { line-height: 1.15 }
+  section, .header { margin-bottom: 5px !important }
+  h2 { padding-bottom: 2px !important; margin-bottom: 4px !important }
+  p, li, .experience-item ul li { line-height: 1.17 !important; margin-bottom: 2px !important }
+  .case-study { padding: 4px 8px !important }
+  .job-title, .job-meta { display: inline }
+  .job-title { font-size: 10pt !important; margin-right: 6px }
+  .experience-item { margin-bottom: 5px }
+  .experience-item ul { margin-top: 3px }
+}
 </style>
 </head>
-
 <body>
 <div class="container">
-
 <header class="header">
-  <div class="header-content">
-    <img src="profilepic.jpg" alt="Taylor Jackson" class="profile-image" />
-
-    <div class="header-text">
-      <h1>Taylor Jackson</h1>
-      <div class="location">Fayetteville, North Carolina</div>
-
-      <div class="header-links">
-        <a id="contact-email" href="mailto:tmjackson97@gmail.com">Email</a>
-        <span class="separator">|</span>
-        <a id="contact-linkedin" href="https://www.linkedin.com/in/taylorjacksonnc/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-        <span class="print-contact">
+<div class="header-content">
+<img alt="Taylor Jackson" class="profile-image" onerror="this.style.display='none'" src="profilepic.jpg"/>
+<div class="header-text">
+<h1>Taylor Jackson</h1>
+<div class="location">Fayetteville, North Carolina</div>
+<div class="header-links">
+<a href="mailto:tmjackson97@gmail.com" id="contact-email">Email</a>
+<span class="separator">|</span>
+<a href="https://www.linkedin.com/in/taylorjacksonnc/" id="contact-linkedin" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<span class="print-contact">
           tmjackson97@gmail.com • (910) 301-9628 • linkedin.com/in/taylorjacksonnc/
         </span>
-      </div>
-    </div>
-  </div>
-
-  <div class="actions">
-    <button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
-  </div>
+</div>
+</div>
+</div>
+<div class="actions">
+<button class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+</div>
 </header>
-
 <div class="content">
-
-      <section>
-        <h2>Summary</h2>
-        <p>Security+ certified cybersecurity professional with hands-on experience in SOC operations, including SIEM monitoring, alert triage, and incident investigation. Experienced in analyzing network and endpoint activity, correlating security events, and identifying threats through lab environments, CTF competitions, and real-world vulnerability disclosure coordinated with CISA.</p>
-      </section>
-      
-      <section>
-        <h2>Technical Skills</h2>
-        <ul class="skills-list">
-          <li>Security Monitoring: Log analysis, triage, and escalation</li>
-          <li>Networking: Routers, switches, VPNs, firewalls, wireless infrastructure</li>
-          <li>Security Operations: SIEM monitoring, alert triage, incident response, log analysis.</li>
-          <li>Operating Systems: Windows, Linux (Ubuntu, Kali)</li>
-          <li>Security Tools: Wireshark, Nmap, Metasploit, Nessus, Burp Suite, Splunk, Elastic Stack, Suricata, Snort, Autopsy, FTK Imager</li>
-          <li>Programming/Scripting: Python, Bash, PowerShell</li>
-        </ul>
-      </section>
-      
-      <section>
-        <h2>Certifications</h2>
-        <ul class="cert-list">
-          <li>CompTIA Security+ (SY0-701) - Issued July 2024</li>
-        </ul>
-      </section>
 <section>
-  
-  <h2>Security Case Study</h2>
-  <div class="case-study">
-    <p>
-      While conducting independent, passive OSINT research using publicly available tools,
-      I identified multiple internet-exposed Automated Tank Gauge (ATG) systems associated
-      with fuel infrastructure.
-    </p>
-    <p>
-      To remain within ethical and legal boundaries, all activity was limited to
-      non-intrusive observation. No authentication attempts, exploitation, or interaction
-      with live systems was performed. Exposure was validated through publicly observable indicators only,
-      with care taken to avoid any action that could impact system availability or behavior.
-    </p>
-    <p>
-      After documenting more than ten exposed systems, I analyzed common misconfigurations and assessed
-      potential operational and safety risks associated with publicly accessible ICS/OT components.
-      Findings were compiled into a structured report designed to clearly communicate risk to
-      non-technical stakeholders.
-    </p>
-    <p>
-      Following responsible disclosure practices, the findings were submitted to
-      CISA through a coordinated disclosure process. The focus was on highlighting
-      broader infrastructure risk trends rather than identifying individual organizations.
-    </p>
-    <p>
-      This case study reflects my approach to security work: careful scoping, ethical restraint,
-      clear documentation, and effective communication of real-world risk.
-    </p>
-  </div>
-
+<h2>Summary</h2>
+<p>CompTIA Security+ certified cybersecurity student with 160 hours of SOC internship experience, hands-on threat investigation training, and independent security research submitted to CISA. Experienced in SIEM alert triage, network traffic analysis, and Windows endpoint investigations.</p>
 </section>
-
 <section>
-  <h2>Capture The Flag (CTF) Competitions</h2>
-  <ul class="skills-list">
-    <li>
-      Achieved <strong>3rd place</strong> in a National Guard–hosted cybersecurity CTF at Fayetteville Technical Community College while competing <strong>solo against full teams</strong>; solved challenges in PCAP analysis, digital forensics, enumeration, AI prompt injection and web exploitation.
-    </li>
-    <li>Competed in the North Carolina National Guard statewide Minuteman Cyber Cup, placing 12th out of 32 teams; led my team in points by solving challenges in OSINT, network analysis, and web exploitation.</li>
-  </ul>
+<h2>Cybersecurity Experience</h2>
+<div class="experience-item">
+<div class="job-title">Cybersecurity Intern | Carolina Cyber Network — Remote</div>
+<div style="display:block" class="job-meta"><em>Aug 2025 – Dec 2025 | 160 hours</em></div>
+<ul>
+<li>Triaged SIEM alerts during simulated incidents and reviewed event logs to identify suspicious activity.</li>
+<li>Analyzed network traffic in Wireshark and reviewed vulnerability scan results to investigate potential threats.</li>
+<li>Correlated security events in Hack The Box SOC labs to identify indicators of compromise and trace attacker activity.</li>
+</ul></div></section>
+<section>
+<h2>Security Research &amp; Projects</h2>
+<div class="experience-item">
+<div class="job-title">ICS/OT Exposure Assessment — Coordinated Disclosure to CISA</div>
+<ul>
+<li>Independently identified and documented 11 internet-exposed automated tank gauge systems through passive OSINT, assessing potential ICS/OT security risks without interacting with live systems.</li>
+<li>Submitted a coordinated disclosure report to CISA detailing the exposures, recurring misconfigurations, and potential impacts on fuel operations and safety.</li>
+</ul></div>
+<div class="experience-item">
+<div class="job-title">Detection and Log Analysis Lab</div>
+<ul>
+<li>Investigated Windows endpoint and network activity in Splunk and Elastic Stack. Tuned Suricata and Snort rules based on observed traffic and tested YARA rules to identify malicious files.</li>
+</ul></div>
+<div class="experience-item">
+<div class="job-title">Home NAS and Secure Remote Access</div>
+<ul>
+<li>Built a NAS on an Ubuntu VM in Proxmox and installed Jellyfin to stream videos and view photos.</li>
+<li>Placed the NAS on a separate network segment, configured encrypted remote access with Tailscale, and created separate administrator and guest profiles in Jellyfin.</li>
+</ul></div></section>
+<section>
+<h2>Technical Skills</h2>
+<ul class="skills-list">
+<li><strong>Security monitoring</strong> — Splunk, Elastic Stack, Suricata, Snort, SIEM alert triage</li>
+<li><strong>Threat investigation</strong> — Wireshark, Windows Event Logs, YARA, security event analysis</li>
+<li><strong>Vulnerability assessment</strong> — Nmap, Nessus, passive OSINT</li>
+<li><strong>Systems and networking</strong> — Windows, Ubuntu Linux, Proxmox, network segmentation, Tailscale VPN</li>
+<li><strong>Scripting</strong> — Python</li>
+</ul></section>
+<section>
+<h2>Certifications</h2>
+<ul class="cert-list">
+<li><strong>CompTIA Security+ (SY0-701)</strong> | July 2024</li>
+</ul>
 </section>
-      
-      <section>
-        <h2>Experience</h2>
-        
-                <div class="experience-item">
-          <div class="job-title">Cybersecurity Intern</div>
-          <div class="job-meta">Carolina Cyber Network - Remote | Aug 2025–Dec 2025 (160 hours)</div>
-          <ul>
-           <li>Gained hands-on experience in Security Operations Center (SOC) workflows, including alert monitoring, triage, and incident investigation.</li>
-           <li>Identified and analyzed simulated threats, reinforcing understanding of SOC workflows and incident response processes.</li>
-           <li>Analyzed security events and logs using SIEM tools to identify suspicious activity and potential threats.</li>
-           <li>Applied blue team methodologies to detect, investigate, and respond to simulated attack scenarios.</li>
-           <li>Utilized tools such as Wireshark and vulnerability scanning platforms to support threat analysis and network monitoring.</li>
-           <li>Documented findings and contributed to incident reports, improving understanding of response procedures and escalation processes.</li>
-           <li>Developed foundational knowledge of attacker techniques and defensive strategies through practical lab exercises and guided training.</li>
-          </ul>
-        </div>
-
-
-        <div class="experience-item">
-          <div class="job-title">Security Projects and SOC Lab Experience</div>
-          <div class="job-meta">Remote | 2021–Present</div>
-          <ul>
-            <li>Identified and documented 10+ exposed ICS/OT Automated Tank Gauge (ATG) systems through OSINT tools such as Shodan, demonstrating passive reconnaissance and critical infrastructure risk assessment.</li>
-            <li>Submitted a coordinated vulnerability disclosure to CISA, following industry-standard responsible disclosure practices and highlighting systemic misconfigurations affecting multiple critical infrastructure sites.</li>
-            <li>Investigated Windows-based endpoint and network threats by analyzing logs in Splunk and Elastic Stack.</li>
-            <li>Built and managed a virtual home lab environment simulating enterprise networks to practice incident response and detection workflows.</li>
-            <li>Configured and fine-tuned Suricata and Snort for IDS/IPS use cases; analyzed alerts and improved rule sets based on threat behavior.</li>
-            <li>Developed and tested YARA rules for identifying malicious files and anomalous patterns during malware analysis exercises.</li>
-            <li>Conducted hands-on adversary emulation to better understand lateral movement and credential attacks.</li>
-          </ul>
-        </div>
-        
-        <div class="experience-item">
-          <div class="job-title">Bartender</div>
-          <div class="job-meta">Circa 1800, Fayetteville, NC | May 2018–Present</div>
-          <ul>
-            <li>Provides excellent customer service in a fast-paced environment, demonstrating strong communication and interpersonal skills.</li>
-            <li>Manages cash and credit transactions accurately, ensuring accountability and attention to detail.</li>
-            <li>Trains new staff on company policies and procedures, showcasing leadership and teamwork abilities.</li>
-          </ul>
-        </div>
-        
-        <div class="experience-item">
-          <div class="job-title">Service Clerk</div>
-          <div class="job-meta">Postnet, Lumberton, NC | Sep 2012–Mar 2022</div>
-          <ul>
-            <li>Troubleshot computers and computer peripherals for store operations.</li>
-            <li>Provided guidance to customers on printing, graphic design, and shipping services.</li>
-            <li>Used Adobe Creative Cloud (Photoshop) and Microsoft 365 programs daily.</li>
-          </ul>
-        </div>
-      </section>
-      
-      <section>
-        <h2>Education</h2>
-        <div class="education-item">
-          <div class="job-title">Associate of Applied Science in IT/Cybersecurity</div>
-          <div class="job-meta">Fayetteville Technical Community College | Expected May 2027</div>
-        </div>
-      </section>
-    </div>
-  </div>
+<section>
+<h2>Cybersecurity Competitions</h2>
+<ul class="skills-list">
+          <li><strong>National Cyber League (NCL) — Fall 2026</strong><br>Individual Game — <strong>152nd of 5,959 participants (top 2.6%)</strong><br>Team Game — <strong>50th of 3,034 teams (top 1.7%)</strong></li>
+          <li><strong>National Guard CTF at Fayetteville Technical Community College</strong> — Placed <strong>3rd</strong> competing solo against teams. Solved packet analysis, digital forensics, and web exploitation challenges.</li>
+          <li><strong>North Carolina National Guard Minuteman Cyber Cup</strong> — Led the team in points across OSINT, network analysis, and web exploitation challenges. Team placed <strong>12th of 32</strong> statewide.</li>
+        </ul>
+</section>
+<section>
+<h2>Education</h2>
+<div class="education-item">
+<p><strong>Fayetteville Technical Community College</strong> — Fayetteville, NC<br>
+Associate of Applied Science, IT/Cybersecurity | Expected May 2027<br>
+<strong>GPA: 4.0</strong> • President's List • Phi Theta Kappa Honor Society</p>
+</div>
+</section>
+<section><h2>Additional Experience</h2><div class="experience-item">
+<div class="job-title">Bar Manager</div>
+<div class="job-meta">Circa 1800, Fayetteville, NC | May 2018 – Present</div>
+<ul>
+          <li>Manage bar inventory, train new staff, serve guests, and develop cocktail recipes for the menu.</li>
+        </ul>
+</div><div class="experience-item">
+<div class="job-title">Service Clerk</div>
+<div class="job-meta">PostNet, Lumberton, NC | Sep 2012 – Mar 2022</div>
+<ul>
+          <li>Troubleshot store computers and peripherals and helped customers resolve printing issues.</li>
+        </ul>
+</div></section></div>
+</div>
 </body>
 </html>
